@@ -69,6 +69,9 @@
 [submodule "mixeff"]
 	path = mixeff
 	url = https://github.com/bbuchsbaum/mixeff
+[submodule "multidesign"]
+	path = multidesign
+	url = https://github.com/bbuchsbaum/multidesign
 [submodule "neuroatlas"]
 	path = neuroatlas
 	url = https://github.com/bbuchsbaum/neuroatlas
@@ -81,6 +84,12 @@
 [submodule "neurosurf"]
 	path = neurosurf
 	url = https://github.com/bbuchsbaum/neurosurf
+[submodule "neurotabs"]
+	path = neurotabs
+	url = https://github.com/bbuchsbaum/neurotabs
+[submodule "neurothresh"]
+	path = neurothresh
+	url = https://github.com/bbuchsbaum/neurothresh
 [submodule "neurotransform"]
 	path = neurotransform
 	url = https://github.com/bbuchsbaum/neurotransform
