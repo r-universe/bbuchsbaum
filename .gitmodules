@@ -57,6 +57,9 @@
 [submodule "fmrilss"]
 	path = fmrilss
 	url = https://github.com/bbuchsbaum/fmrilss
+[submodule "fmriphysio"]
+	path = fmriphysio
+	url = https://github.com/bbuchsbaum/fmriphysio
 [submodule "fmrireg"]
 	path = fmrireg
 	url = https://github.com/bbuchsbaum/fmrireg
@@ -99,9 +102,6 @@
 [submodule "openneuroR"]
 	path = openneuroR
 	url = https://github.com/bbuchsbaum/openneuroR
-[submodule "phynd"]
-	path = phynd
-	url = https://github.com/bbuchsbaum/phynd
 [submodule "shard"]
 	path = shard
 	url = https://github.com/bbuchsbaum/shard
